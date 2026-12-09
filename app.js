@@ -1,5 +1,5 @@
 // Cuenta regresiva para el Baby Shower. Hora local de Colombia (UTC-5).
-const eventDate = new Date('2026-12-19T13:00:00-05:00').getTime();
+const eventDate = new Date('2026-12-19T15:30:00-05:00').getTime();
 const fields = {
   days: document.getElementById('days'),
   hours: document.getElementById('hours'),
